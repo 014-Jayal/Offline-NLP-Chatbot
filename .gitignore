@@ -1,0 +1,18 @@
+Python internals
+
+pycache/
+*.py[cod]
+*$py.class
+
+Virtual Environment (Crucial: DO NOT UPLOAD THIS)
+
+venv/
+env/
+.env
+
+PyInstaller Build Artifacts
+
+*.spec
+build/
+dist/
+pycache
